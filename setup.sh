@@ -13,14 +13,12 @@ else
     OS="Windows_Server_2022"
 fi
 
-# FIXED USERNAME & PASSWORD
-USER="x"
 PASS="Maddy123@@@"
 
 echo "Installing $OS..."
-echo "Username: $USER"
+echo "Username: Administrator"
 echo "Password: $PASS"
 
 wget https://raw.githubusercontent.com/leitbogioro/Tools/master/Linux_reinstall/InstallNET.sh -O reinstall.sh
 
-bash reinstall.sh -dd "$OS" -u "$USER" -p "$PASS"
+bash reinstall.sh -dd "$OS" --pwd "$PASS"
